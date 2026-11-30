@@ -503,6 +503,10 @@ hash = "bb35e0972b8ae7421f991f92b066c2915c1f2e05655e33263d29e3bb7b6f5c47"
 metafile = true
 
 [[files]]
+file = "mods/effortlessbuilding-neoforge-1.21.1-4.2.jar"
+hash = "edf8c129ea6bf1f745f8bcec4b140c07f464d9774e3ffc3683cb130b5f84aec1"
+
+[[files]]
 file = "mods/elytra-slot.pw.toml"
 hash = "9e2b351f3cabb1252259f5383e6f2fec3e3d90534dbecddef4ed183eba42f35a"
 metafile = true
