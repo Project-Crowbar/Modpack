@@ -488,11 +488,6 @@ hash = "9ba9429afe373ac3b955325120adfd18d5cb342db0f7e12fb7774839a05c587d"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "58599a63ba1c1ccde79daf988393fa5131884f6cced04f23e19428d05e0f6816"
-metafile = true
-
-[[files]]
 file = "mods/drive-by-wire-sable.pw.toml"
 hash = "dfcf0ef42d5dc33213781ebd3bc2c5e0debd9bb6540006d9941a02906fb33601"
 metafile = true
