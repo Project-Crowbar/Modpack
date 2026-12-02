@@ -832,8 +832,8 @@ hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
 
 [[files]]
-file = "mods/prcbcore-261123.jar"
-hash = "59d4fb5bf9ad2c1e47d7240d1c957a9d69c7148d706ba89b9f96b310c8613d60"
+file = "mods/prcbcore-261202.jar"
+hash = "be0f871bc1f05df518ccb62c618701f408ec7afda2d85249b1cf291f48f3d500"
 
 [[files]]
 file = "mods/prickle.pw.toml"
