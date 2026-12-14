@@ -344,6 +344,11 @@ hash = "dcbb37e828a2f915e64a2ef839a742761a553a2e3b923b000ffba95db7503ac3"
 metafile = true
 
 [[files]]
+file = "mods/create-dup-fix.pw.toml"
+hash = "f5b3cf405405845102b2031c4a30d6eff2ecfd5c3ff05089774ef94c0e3226eb"
+metafile = true
+
+[[files]]
 file = "mods/create-easyfilling.pw.toml"
 hash = "ca453d26136bdedfdc46fe31a20019e2d8a2e4743cb69078348684f91fa64599"
 metafile = true
@@ -732,11 +737,6 @@ hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
 metafile = true
 
 [[files]]
-file = "mods/modded-votifier.pw.toml"
-hash = "2b4e72c2c53990c324ca1819a301dd14b584607d847b2cdefb152a8855a6fe2b"
-metafile = true
-
-[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "ef65836e005bd42a0f40df30a94eba1ad7ee5ed3194b11eafbeadc64edb44252"
 metafile = true
@@ -833,7 +833,7 @@ metafile = true
 
 [[files]]
 file = "mods/prcbcore-261202.jar"
-hash = "be0f871bc1f05df518ccb62c618701f408ec7afda2d85249b1cf291f48f3d500"
+hash = "92b8d8a48a3d6030acb7ea17a1d1fcb4ad04abd4420c136d9928e903a4cc8c20"
 
 [[files]]
 file = "mods/prickle.pw.toml"
@@ -873,11 +873,6 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "a178e820ddb4152e49f423440e8030e04a1d14e50ce3462db4658eeeb77d8793"
-metafile = true
-
-[[files]]
-file = "mods/sable-assembly-fix.pw.toml"
-hash = "fdc6fe65500173201eafb23bb095ef3479d2e65d796864ef83369b8f4384eef0"
 metafile = true
 
 [[files]]
