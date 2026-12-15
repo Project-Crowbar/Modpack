@@ -345,7 +345,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-dup-fix.pw.toml"
-hash = "f5b3cf405405845102b2031c4a30d6eff2ecfd5c3ff05089774ef94c0e3226eb"
+hash = "518c575e25233c2fa577470152e89fdd7fdec3d642355ccd48cc9ab8d03a9015"
 metafile = true
 
 [[files]]
@@ -856,9 +856,8 @@ hash = "6bee7be8af8f9247fbf84dcd1ec9af2adaa42e55d52ab8a5bfe9b6ff7c94da46"
 metafile = true
 
 [[files]]
-file = "mods/refined-storage.pw.toml"
-hash = "aaf0d7287d0b48ed96307ffa1fd8bbe7a3d6bfc837be1e6ba42c09063b988e69"
-metafile = true
+file = "mods/refinedstorage-neoforge-2.0.9.jar"
+hash = "8c8b02f6654e2d7b4452b79c0806efd910f7ebb87651742b7fbd382af73447ae"
 
 [[files]]
 file = "mods/resettable-trial-vaults-spawners.pw.toml"
