@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "mekanism:ingot_refined_obsidian"
+    }
+  ],
+  "results": [
+    {
+      "id": "createcasing:shadow_steel_sheet"
+    }
+  ]
+}

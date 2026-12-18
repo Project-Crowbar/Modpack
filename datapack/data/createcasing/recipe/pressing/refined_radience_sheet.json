@@ -1,0 +1,13 @@
+{
+  "type": "create:pressing",
+  "ingredients": [
+    {
+      "item": "mekanism:ingot_refined_glowstone"
+    }
+  ],
+  "results": [
+    {
+      "id": "createcasing:refined_radiance_sheet"
+    }
+  ]
+}

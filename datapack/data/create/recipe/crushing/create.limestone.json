@@ -1,0 +1,17 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create:limestone"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:bonemeal"
+    },
+    {
+      "chance": 0.5,
+      "id": "minecraft:bonemeal"
+    }
+  ]
+}

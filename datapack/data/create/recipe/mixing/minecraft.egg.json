@@ -1,0 +1,48 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:bonemeal"
+    },
+    {
+      "item": "minecraft:wheat_seed"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "minecraft:egg"
+    }
+  ]
+}

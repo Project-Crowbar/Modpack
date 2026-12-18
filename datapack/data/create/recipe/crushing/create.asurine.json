@@ -1,0 +1,22 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "item": "create:asurine"
+    }
+  ],
+  "results": [
+    {
+      "chance": 0.3,
+      "id": "create:crushed_raw_zinc"
+    },
+    {
+      "chance": 0.3,
+      "id": "create:zinc_nugget"
+    },
+    {
+      "chance": 0.1,
+      "id": "minecraft:lapis_lazuli"
+    }
+  ]
+}
