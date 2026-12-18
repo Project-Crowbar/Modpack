@@ -642,6 +642,11 @@ hash = "53bf2dc4b6a32f8feb4aa56b53f16ef01892a25b0acaf992366f178424d3b9e8"
 metafile = true
 
 [[files]]
+file = "mods/interiors.pw.toml"
+hash = "e7e6b3effe3022cf1fdb900c857111fdcbfd6b385c2d5bd28c914efaed436ecb"
+metafile = true
+
+[[files]]
 file = "mods/irons-lib.pw.toml"
 hash = "7b2a2b43fe954008be6c638acb6c10586af817fa56b124b407dc23563b9675c1"
 metafile = true
@@ -674,6 +679,16 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "fe3316666c40c4f2f11b6c555194379cd81c65c5867fcc146a8bdecd6f9e773a"
+metafile = true
+
+[[files]]
+file = "mods/lc-tech.pw.toml"
+hash = "080f88eb1f74b14604c3c00af84cee515df4679577929ba9694707c2e86daf9d"
+metafile = true
+
+[[files]]
+file = "mods/lightmans-currency.pw.toml"
+hash = "fd7402b385c133630eea8f1ab08dd64983e996f10df850791144cbfb2093e37d"
 metafile = true
 
 [[files]]
