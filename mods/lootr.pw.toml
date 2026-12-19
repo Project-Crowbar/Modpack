@@ -1,13 +1,13 @@
 name = "Lootr"
-filename = "lootr-neoforge-1.21.1-1.11.38.127.jar"
+filename = "lootr-neoforge-1.21.1-1.11.38.128.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/EltpO5cN/versions/SPOrIzX8/lootr-neoforge-1.21.1-1.11.38.127.jar"
+url = "https://cdn.modrinth.com/data/EltpO5cN/versions/ptToQiRD/lootr-neoforge-1.21.1-1.11.38.128.jar"
 hash-format = "sha512"
-hash = "7496051c1ba98f8801b8eb81773d1baec16166c3d2c5682476bd6f9433f794095099cea609fd5610525edb7c450b1bacd0011a31763e91c77c9a0034c8245ca3"
+hash = "6e40c6f6fa3e8a82ad018a8bfe39b79b3117d6567d6dd8205780d823dd8af1785d4a5a85137a620c12a37af8fd666d60f4fb27d71717ece44171f62fab97dbc1"
 
 [update]
 [update.modrinth]
 mod-id = "EltpO5cN"
-version = "SPOrIzX8"
+version = "ptToQiRD"

@@ -1,12 +1,12 @@
 name = "Project Crowbar"
 author = "Nikk"
-version = "261128"
+version = "261219"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "29ec759a4bf7493623097a98764a7a24909c7680524d28d2e3e0c105d469bd4b"
+hash = "d49f5876bf04354c7d25076ae02bc9b1b11b5d6be191758d8e9d58f9f9ccbaef"
 
 [versions]
 minecraft = "1.21.1"

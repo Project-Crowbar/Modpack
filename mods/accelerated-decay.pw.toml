@@ -1,13 +1,13 @@
 name = "Accelerated Decay"
-filename = "accelerated-decay-neoforge-21.0.0.jar"
+filename = "accelerated-decay-neoforge-21.1.1.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/laX5CckD/versions/rtgQ5T5Q/accelerated-decay-neoforge-21.0.0.jar"
+url = "https://cdn.modrinth.com/data/laX5CckD/versions/47HjDoAx/accelerated-decay-neoforge-21.1.1.jar"
 hash-format = "sha512"
-hash = "d4c2e620c5acecdfbdbcf406d076d52fc48b8ce052bb724bbe5f0e8df505449b23de981cf8280802e57822222d58c3df789348e60c90cf32d18f436887576c9b"
+hash = "f8b58694f2b647f6efa3b0f2805988a6ceaacb543ea6a60ef92cdbbaa46a2de06d471ed356a20b8cc79c27ad6bff1f478145dfb1f569dbbb929a677eef8b9aed"
 
 [update]
 [update.modrinth]
 mod-id = "laX5CckD"
-version = "rtgQ5T5Q"
+version = "47HjDoAx"
